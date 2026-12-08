@@ -1,0 +1,6 @@
+{
+  "name": "FloodMap Pangkalpinang",
+  "description": "Peta dan pelaporan banjir Kota Pangkalpinang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
